@@ -1,6 +1,7 @@
 "use strict";
 
-// Draw the Apple-style mark on the Apple Card tile with Canvas bezier curves.
+
+// Draw the Apple-style mark using Canvas bezier curves.
 function drawBezierAppleLogo() {
   const canvas = document.getElementById("bezier-apple-logo");
   if (!(canvas instanceof HTMLCanvasElement)) return;
@@ -8,34 +9,38 @@ function drawBezierAppleLogo() {
   const context = canvas.getContext("2d");
   if (!context) return;
 
-  // The canvas is 3x its displayed dimensions for a sharper result on high-DPI screens.
+  // The canvas is 3x its displayed dimensions for high-DPI rendering.
   context.scale(3, 3);
   context.fillStyle = "#1d1d1f";
 
-  // Leaf.
   context.beginPath();
-  context.moveTo(16.4, 10.2);
-  context.bezierCurveTo(15.7, 6.4, 18.4, 2.1, 23.2, 0.8);
-  context.bezierCurveTo(24.4, 5.1, 21.8, 9.3, 16.4, 10.2);
+
+  // Body.
+  context.moveTo(12.152, 6.896);
+  context.bezierCurveTo(11.204, 6.896, 9.737, 5.818, 8.192, 5.856);
+  context.bezierCurveTo(6.152, 5.883, 4.282, 7.039, 3.231, 8.87);
+  context.bezierCurveTo(1.114, 12.545, 2.685, 17.973, 4.75, 20.96);
+  context.bezierCurveTo(5.763, 22.414, 6.958, 24.05, 8.542, 23.999);
+  context.bezierCurveTo(10.062, 23.934, 10.632, 23.012, 12.477, 23.012);
+  context.bezierCurveTo(14.308, 23.012, 14.827, 23.999, 16.437, 23.96);
+  context.bezierCurveTo(18.074, 23.934, 19.113, 22.48, 20.113, 21.012);
+  context.bezierCurveTo(21.269, 19.324, 21.749, 17.687, 21.775, 17.597);
+  context.bezierCurveTo(21.736, 17.584, 18.593, 16.376, 18.555, 12.74);
+  context.bezierCurveTo(18.529, 9.7, 21.035, 8.246, 21.152, 8.181);
+  context.bezierCurveTo(19.723, 6.091, 17.529, 5.857, 16.762, 5.805);
+  context.bezierCurveTo(14.762, 5.649, 13.087, 6.896, 12.152, 6.896);
+
   context.closePath();
   context.fill();
 
-  // Body. The inward curve on the upper-right side suggests the familiar bite.
+  // Leaf.
   context.beginPath();
-  context.moveTo(16.4, 13);
-  context.bezierCurveTo(13.7, 13, 11.6, 14.7, 9.3, 14.7);
-  context.bezierCurveTo(7.4, 14.7, 5.9, 13.1, 4.2, 13.1);
-  context.bezierCurveTo(1.7, 13.1, 0.6, 16.1, 0.6, 19.5);
-  context.bezierCurveTo(0.6, 24.7, 4, 30.7, 6.8, 33.8);
-  context.bezierCurveTo(8.1, 35.2, 9.4, 35.8, 10.9, 35.4);
-  context.bezierCurveTo(12.3, 35.1, 13.5, 34.2, 15.2, 34.2);
-  context.bezierCurveTo(16.9, 34.2, 18.2, 35.4, 19.8, 35.4);
-  context.bezierCurveTo(21.5, 35.4, 23.2, 33.1, 24.9, 30.3);
-  context.bezierCurveTo(26, 28.5, 26.8, 26.5, 27.5, 24.5);
-  context.bezierCurveTo(24.1, 23.2, 22, 20.6, 22, 17.4);
-  context.bezierCurveTo(22, 14.9, 23.3, 12.7, 25.5, 11.3);
-  context.bezierCurveTo(23.7, 9.6, 21.1, 9.2, 18.8, 10.3);
-  context.bezierCurveTo(17.8, 10.8, 17, 11.5, 16.4, 13);
+  context.moveTo(15.53, 3.83);
+  context.bezierCurveTo(16.373, 2.818, 16.93, 1.403, 16.775, 0);
+  context.bezierCurveTo(15.568, 0.052, 14.113, 0.805, 13.243, 1.818);
+  context.bezierCurveTo(12.463, 2.714, 11.789, 4.156, 11.97, 5.532);
+  context.bezierCurveTo(13.308, 5.636, 14.686, 4.844, 15.53, 3.83);
+
   context.closePath();
   context.fill();
 }
