@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Apple — Homepage Replica</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<header class="global-nav">
+		<nav class="nav-inner" aria-label="Global navigation">
+			<a class="apple-mark" href="#" aria-label="Apple home">
+				<svg class="apple-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 36" role="img"
+					aria-label="Apple logo">
+					<path d="M16.4 10.2C15.7 6.4 18.4 2.1 23.2.8c1.2 4.3-1.4 8.5-6.8 9.4Z" />
+					<path
+						d="M16.4 13c-2.7 0-4.8 1.7-7.1 1.7-1.9 0-3.4-1.6-5.1-1.6-2.5 0-3.6 3-3.6 6.4 0 5.2 3.4 11.2 6.2 14.3 1.3 1.4 2.6 2 4.1 1.6 1.4-.3 2.6-1.2 4.3-1.2 1.7 0 3 1.2 4.6 1.2 1.7 0 3.4-2.3 5.1-5.1 1.1-1.8 1.9-3.8 2.6-5.8-3.4-1.3-5.5-3.9-5.5-7.1 0-2.5 1.3-4.7 3.5-6.1-1.8-1.7-4.4-2.1-6.7-1-1 .5-1.8 1.2-2.4 2.7Z" />
+				</svg>
+			</a>
+			<a class="nav-link" href="#">Store</a>
+			<a class="nav-link" href="#">Mac</a>
+			<a class="nav-link" href="#">iPad</a>
+			<a class="nav-link" href="#">iPhone</a>
+			<a class="nav-link" href="#">Watch</a>
+			<a class="nav-link" href="#">Vision</a>
+			<a class="nav-link" href="#">AirPods</a>
+			<a class="nav-link" href="#">Home</a>
+			<a class="nav-link" href="#">Entertainment</a>
+			<a class="nav-link" href="#">Accessories</a>
+			<a class="nav-link" href="#">Support</a>
+			<a class="nav-icon" href="#" aria-label="Search">⌕</a>
+			<a class="nav-icon" href="#" aria-label="Shopping bag">♧</a>
+			<span class="mobile-menu" aria-hidden="true">☰</span>
+		</nav>
+	</header>
+
+	<div class="promo-strip">
+		Starting Black Friday, get an Apple Gift Card up to $300 when you buy an eligible product.
+		<a href="#">Learn more ›</a>
+	</div>
+
+	<main>
+		<section class="hero iphone">
+			<div class="hero-copy">
+				<h1>iPhone</h1>
+				<p>Meet the most powerful iPhone lineup ever.</p>
+				<div class="actions"><a href="#">Learn more</a><a href="#">Shop iPhone</a></div>
+			</div>
+			<div class="hero-image" role="img" aria-label="iPhone family"></div>
+		</section>
+
+		<section class="hero mac">
+			<div class="hero-copy">
+				<h1>MacBook Neo</h1>
+				<p>Amazing Mac. Surprising price.</p>
+				<div class="actions"><a href="#">Learn more</a><a href="#">Buy</a></div>
+			</div>
+			<div class="hero-image" role="img" aria-label="MacBook Neo"></div>
+		</section>
+
+		<section class="hero watch">
+			<div class="hero-copy">
+				<h1>WATCH</h1>
+				<p>The most accurate heart rate sensing in a wearable.<sup>1</sup></p>
+				<div class="actions"><a href="#">Learn more</a><a href="#">Buy</a></div>
+			</div>
+			<div class="hero-image" role="img" aria-label="Apple Watch Series 12"></div>
+		</section>
+
+		<section class="tiles">
+			<article class="tile gifts">
+				<div class="tile-copy">
+					<h2>Gifts they’ll love.</h2>
+					<p>Find their perfect match this holiday.</p>
+					<div class="actions"><a href="#">Shop gifts</a></div>
+				</div>
+				<div class="tile-image"></div>
+			</article>
+
+			<article class="tile ipad">
+				<div class="tile-copy">
+					<h2>iPad</h2>
+					<p>Now with the speed of the A16 chip and double the starting storage.</p>
+					<div class="actions"><a href="#">Learn more</a><a href="#">Buy</a></div>
+				</div>
+				<div class="tile-image"></div>
+			</article>
+
+			<article class="tile airpods">
+				<div class="tile-copy">
+					<h2>AirPods Pro 3</h2>
+					<p>The world’s best in-ear Active Noise Cancellation.</p>
+					<div class="actions"><a href="#">Learn more</a><a href="#">Buy</a></div>
+				</div>
+				<div class="tile-image"></div>
+			</article>
+
+			<article class="tile homeview">
+				<div class="tile-copy">
+					<h2>Home</h2>
+					<p>Designed for life at home.</p>
+					<div class="actions"><a href="#">Learn more</a><a href="#">Buy</a></div>
+				</div>
+				<div class="tile-image"></div>
+			</article>
+
+			<article class="tile upgrade">
+				<div class="tile-copy">
+					<h2>Upgrade to iPhone</h2>
+					<p>Love it. Lease it. Upgrade it.<sup>2</sup></p>
+					<div class="actions"><a href="#">Learn more</a></div>
+				</div>
+				<div class="tile-image"></div>
+			</article>
+
+			<article class="tile card">
+				<div class="tile-copy">
+					<h2>
+						<canvas id="bezier-apple-logo" class="bezier-apple-logo" width="96" height="108" role="img"
+							aria-label="Apple logo"></canvas>
+						Card
+					</h2>
+					<p>Get up to 3% Daily Cash back with every purchase.</p>
+					<div class="actions"><a href="#">Learn more</a><a href="#">Apply now</a></div>
+				</div>
+				<div class="tile-image"></div>
+			</article>
+		</section>
+
+		<section class="entertainment">
+			<h2>Endless entertainment.</h2>
+			<div class="carousel" id="shows">
+				<div class="show-card">
+					<div><strong>MLS on Apple TV</strong><span>Watch every club, every match, live—all season
+							long.</span></div>
+				</div>
+				<div class="show-card">
+					<div><strong>Comedy</strong><span>Take another swing.</span></div>
+				</div>
+				<div class="show-card">
+					<div><strong>Crime</strong><span>The only way to save a villain’s missing victim is to get close
+							enough to risk becoming one.</span></div>
+				</div>
+				<div class="show-card">
+					<div><strong>F1 on Apple TV</strong><span>Every Grand Prix™, live and on demand—all year
+							long.</span></div>
+				</div>
+			</div>
+			<div class="dots" aria-label="Choose a slide">
+				<button type="button" aria-label="Slide 1"></button>
+				<button type="button" aria-label="Slide 2"></button>
+				<button type="button" aria-label="Slide 3"></button>
+				<button type="button" aria-label="Slide 4"></button>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="footnotes">
+			<p>1. Feature availability and accuracy may vary by region and conditions.</p>
+			<p>2. Financing and upgrade options are subject to eligibility and terms.</p>
+			<p>Some features, applications, and services may not be available in all regions or languages.</p>
+		</div>
+
+		<div class="footer-columns">
+			<div>
+				<h3>Shop and Learn</h3>
+				<a href="#">Store</a><a href="#">Mac</a><a href="#">iPad</a><a href="#">iPhone</a><a
+					href="#">Watch</a><a href="#">Vision</a><a href="#">AirPods</a><a href="#">TV &amp; Home</a><a
+					href="#">Accessories</a>
+			</div>
+			<div>
+				<h3>Account</h3>
+				<a href="#">Manage Your Apple Account</a><a href="#">Apple Store Account</a><a href="#">iCloud.com</a>
+				<h3>Entertainment</h3>
+				<a href="#">Apple One</a><a href="#">Apple TV</a><a href="#">Apple Music</a><a href="#">Apple Arcade</a>
+			</div>
+			<div>
+				<h3>Apple Store</h3>
+				<a href="#">Find a Store</a><a href="#">Genius Bar</a><a href="#">Today at Apple</a><a href="#">Apple
+					Camp</a><a href="#">Shopping Help</a>
+			</div>
+			<div>
+				<h3>For Business</h3>
+				<a href="#">Apple and Business</a><a href="#">Shop for Business</a>
+				<h3>For Education</h3>
+				<a href="#">Apple and Education</a><a href="#">Shop for K-12</a>
+			</div>
+			<div>
+				<h3>Apple Values</h3>
+				<a href="#">Accessibility</a><a href="#">Education</a><a href="#">Environment</a><a
+					href="#">Privacy</a><a href="#">Supplier Responsibility</a>
+				<h3>About Apple</h3>
+				<a href="#">Newsroom</a><a href="#">Career Opportunities</a><a href="#">Investors</a><a href="#">Contact
+					Apple</a>
+			</div>
+		</div>
+
+		<div class="footer-bottom">
+			<p>More ways to shop: <a href="#">Find an Apple Store</a> or <a href="#">other retailer</a> near you. Or
+				call 0800 803 021.</p>
+			<p>
+				<img class="footer-apple-logo" src="apple_logo.png" alt="Apple logo">
+				Copyright © 2026 Apple Inc. All rights reserved.　<a href="#">Privacy Policy</a>　|　<a href="#">Terms of
+					Use</a>　|　<a href="#">Legal</a>　|　<a href="#">Site Map</a>
+			</p>
+		</div>
+	</footer>
+
+	<!-- SweetAlert2 provides the notice shown when any link or button is clicked. -->
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+	<script src="script.js"></script>
+</body>
+
+</html>
