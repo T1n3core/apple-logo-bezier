@@ -25,7 +25,7 @@ A recreation of Apple's homepage, developed as a school assignment focused on SV
 ## Project Structure
 
 ```text
-apple-homepage-replica/
+apple-logo-bezier/
 ├── index.html
 ├── styles.css
 ├── script.js
