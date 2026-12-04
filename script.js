@@ -1,7 +1,6 @@
 "use strict";
 
 
-// Draw the Apple-style mark using Canvas bezier curves.
 function drawBezierAppleLogo() {
   const canvas = document.getElementById("bezier-apple-logo");
   if (!(canvas instanceof HTMLCanvasElement)) return;
@@ -9,13 +8,11 @@ function drawBezierAppleLogo() {
   const context = canvas.getContext("2d");
   if (!context) return;
 
-  // The canvas is 3x its displayed dimensions for high-DPI rendering.
   context.scale(3, 3);
   context.fillStyle = "#1d1d1f";
 
   context.beginPath();
 
-  // Body.
   context.moveTo(12.152, 6.896);
   context.bezierCurveTo(11.204, 6.896, 9.737, 5.818, 8.192, 5.856);
   context.bezierCurveTo(6.152, 5.883, 4.282, 7.039, 3.231, 8.87);
@@ -32,8 +29,7 @@ function drawBezierAppleLogo() {
 
   context.closePath();
   context.fill();
-
-  // Leaf.
+  
   context.beginPath();
   context.moveTo(15.53, 3.83);
   context.bezierCurveTo(16.373, 2.818, 16.93, 1.403, 16.775, 0);
@@ -59,13 +55,10 @@ function showHomepageNotice() {
     return;
   }
 
-  // Fallback in case the SweetAlert2 CDN cannot be reached.
   window.alert(message);
 }
 
 function attachHomepageNotices() {
-  // The page uses links for its Apple-style calls to action and buttons for carousel dots.
-  // Treat both as controls so every clickable item displays the same notice.
   document.querySelectorAll("a, button").forEach((control) => {
     control.addEventListener("click", (event) => {
       if (control instanceof HTMLAnchorElement) {
