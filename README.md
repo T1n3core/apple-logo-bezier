@@ -2,6 +2,8 @@
 
 A recreation of Apple's homepage, developed as a school assignment focused on SVG graphics and their implementation in web development.
 
+link: https://t1n3core.github.io/apple-logo-bezier/
+
 ## Features
 
 - Responsive layout inspired by Apple's official homepage.
